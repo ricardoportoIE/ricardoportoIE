@@ -2,53 +2,54 @@
 
 # Ricardo Porto
 
-### Software Engineer · Python & Java · Backend · Cloud
+### Backend Engineer · Python · Cloud · Applied AI
 
-I build API-driven applications with **Python, Java and React**, focusing on secure business workflows, relational data, automated testing and reproducible delivery.
+I build **secure APIs, reliable business workflows and AI-powered applications** with Python and PostgreSQL. My projects combine backend engineering, automated testing and reproducible cloud delivery. I also develop Java/Spring Boot services and React interfaces.
 
-**Based in Dublin, Ireland · Interested in software and backend engineering opportunities in Ireland and the UK**
+**Based in Dublin, Ireland · Open to backend, cloud and applied AI opportunities in Ireland and the UK**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardoportoie/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 </div>
 
 ## Portfolio at a glance
 
-Four complementary case studies, with source code, tests and engineering documentation. Try the [live browser game](https://game.ricardoporto.dev/) for an interactive example.
+Five projects demonstrating **backend systems, applied AI and cloud delivery**, with source code, tests and documented design decisions. The [live browser game](https://game.ricardoporto.dev/) adds a hands-on example of frontend engineering.
 
 | Project | Business problem | Engineering evidence |
 | --- | --- | --- |
-| [**Resource Lending API**](https://github.com/ricardoportoIE/resource-lending-api) | Manage shared assets, loans and reservation queues | Java/Spring, concurrency control, transactional workflows, Outbox and observability |
+| [**JobHunter AI**](https://github.com/ricardoportoIE/jobhunter-ai) | Turn career evidence and vacancies into reviewed application material | FastAPI, structured LLM outputs, semantic retrieval, durable workflows and AI cost controls |
 | [**Job Application Tracker**](https://github.com/ricardoportoIE/job-application-tracker) | Organise applications, companies and hiring timelines | Python/FastAPI, user isolation, Terraform and a validated AWS deployment |
+| [**Resource Lending API**](https://github.com/ricardoportoIE/resource-lending-api) | Manage shared assets, loans and reservation queues | Java/Spring, concurrency control, transactional workflows, Outbox and observability |
 | [**GDA Environmental Reporting**](https://github.com/ricardoportoIE/gda-environmental-reporting-platform) | Submit, locate and review environmental reports | Django/React, PostGIS, access control, end-to-end and accessibility testing |
 | [**Chronicles of Eldoria**](https://github.com/ricardoportoIE/chronicles-of-eldoria-game) · [Play online](https://game.ricardoporto.dev/) | Deliver responsive browser gameplay across desktop and mobile layouts | JavaScript, Canvas 2D, browser input, accessibility checks and automated performance budgets |
 
 ## Featured engineering work
 
-### Resource Lending API
-**Java 21 · Spring Boot · Spring Security · PostgreSQL · React · TypeScript**
+### JobHunter AI
+**Python · FastAPI · PostgreSQL · OpenAI API · React · TypeScript · Docker · AWS**
 
-[![CI](https://github.com/ricardoportoIE/resource-lending-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardoportoIE/resource-lending-api/actions/workflows/ci.yml)
+[![CI](https://github.com/ricardoportoIE/jobhunter-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardoportoIE/jobhunter-ai/actions/workflows/ci.yml)
 
-A modernised academic application for lending individually tracked assets, with a borrower console and staff operations dashboard.
+An AI career assistant that matches vacancies to documented experience and generates application drafts for review.
 
-- **Domain correctness:** explicit loan state transitions, role-based policies, FIFO reservations and audit events.
-- **Concurrency:** pessimistic locking and database constraints, backed by PostgreSQL Testcontainers tests for simultaneous claims.
-- **Reliable commands and integration:** persistent idempotency keys, response replay and transactional Outbox notifications with retries.
-- **Security and visibility:** access-token revocation, rotating refresh tokens, recovery flows, OpenTelemetry, Prometheus, Grafana and Jaeger.
-- **Verification:** JUnit, MockMvc, JaCoCo, Vitest, Testing Library and accessibility checks, with container builds and security workflows.
+- **Evidence-led AI:** structured LLM outputs, semantic retrieval and evidence validation, combined with deterministic scoring and human review.
+- **Workflow reliability:** durable checkpoints, content-scoped approvals, idempotency and recovery from uncertain outcomes, validated through local application rehearsals.
+- **Cost controls:** atomic AI budget reservations, configuration-aware caching and usage reconciliation.
+- **Secure integrations:** owner-scoped data access and optional read-only Gmail OAuth with PKCE and encrypted credentials.
+- **Verification:** API, frontend and browser tests, database recovery checks and GitHub Actions quality gates.
 
-**Scope:** a modular monolith, not a microservices deployment. Cloud hosting, shared rate limiting and a production email provider remain extension points.
+**Deployment evidence:** a local Docker application, plus a completed temporary AWS EC2 deployment using Terraform. Backup recovery and scheduled termination were validated before resource teardown.
 
-[Explore the code](https://github.com/ricardoportoIE/resource-lending-api) · [Architecture](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/architecture.md) · [Testing strategy](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/testing.md) · [Threat model](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/threat-model.md)
+[Explore the code](https://github.com/ricardoportoIE/jobhunter-ai) · [AI evaluations](https://github.com/ricardoportoIE/jobhunter-ai/blob/main/docs/evals/luna-migration.md) · [Workflow and recovery](https://github.com/ricardoportoIE/jobhunter-ai/blob/main/docs/phase-6/operations.md) · [AWS validation](https://github.com/ricardoportoIE/jobhunter-ai/blob/main/docs/phase-5/validation.md)
 
 ### Job Application Tracker
 **Python · FastAPI · PostgreSQL · React · TypeScript · AWS · Terraform**
@@ -63,9 +64,26 @@ A full-stack recruitment workflow application with an end-to-end cloud deploymen
 - Least-privilege runtime database access, hardened containers, structured logs and protected Prometheus metrics.
 - Independent backend, frontend, Terraform and Docker quality gates.
 
-**Deployment evidence:** deployed and validated in AWS `eu-west-1`, including authentication and database persistence. Infrastructure was then destroyed with Terraform to control cost; this is not an always-on demo.
+**Deployment evidence:** deployed and validated in AWS `eu-west-1`, including authentication and database persistence. The temporary environment was then destroyed with Terraform to control cost.
 
 [Explore the code](https://github.com/ricardoportoIE/job-application-tracker) · [AWS validation evidence](https://github.com/ricardoportoIE/job-application-tracker/tree/main/docs/evidence) · [Architecture decisions](https://github.com/ricardoportoIE/job-application-tracker/tree/main/docs/adr)
+
+### Resource Lending API
+**Java 21 · Spring Boot · Spring Security · PostgreSQL · React · TypeScript**
+
+[![CI](https://github.com/ricardoportoIE/resource-lending-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardoportoIE/resource-lending-api/actions/workflows/ci.yml)
+
+A modernised academic application for lending individually tracked assets, with a borrower console and staff operations dashboard.
+
+- **Domain correctness:** explicit loan state transitions, role-based policies, FIFO reservations and audit events.
+- **Concurrency:** pessimistic locking and database constraints, backed by PostgreSQL Testcontainers tests for simultaneous claims.
+- **Reliable commands and integration:** persistent idempotency keys, response replay and transactional Outbox notifications with retries.
+- **Security and visibility:** access-token revocation, rotating refresh tokens, recovery flows, OpenTelemetry, Prometheus, Grafana and Jaeger.
+- **Verification:** JUnit, MockMvc, JaCoCo, Vitest, Testing Library and accessibility checks, with container builds and security workflows.
+
+**Scope:** a containerised modular monolith. Cloud hosting, shared rate limiting and a production email provider remain extension points.
+
+[Explore the code](https://github.com/ricardoportoIE/resource-lending-api) · [Architecture](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/architecture.md) · [Testing strategy](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/testing.md) · [Threat model](https://github.com/ricardoportoIE/resource-lending-api/blob/main/docs/threat-model.md)
 
 ### GDA Environmental Reporting Platform
 **Python · Django REST Framework · React · TypeScript · PostGIS · Redis**
@@ -99,23 +117,24 @@ A modernised academic survival game with a playable browser demo, demonstrating 
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Backend** | Python, Java, FastAPI, Django REST Framework, Spring Boot, Spring Data JPA, Hibernate, REST APIs, OpenAPI |
-| **Frontend** | React, TypeScript, JavaScript, Vite, ES Modules, Canvas 2D, Three.js enhancements, responsive interfaces, browser input, API integration |
+| **Backend** | Python, FastAPI, Django REST Framework, Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, OpenAPI, Pydantic |
+| **Applied AI** | OpenAI Responses API, structured outputs, embeddings, semantic retrieval, evidence validation, human approval, AI cost controls |
 | **Data** | SQL, PostgreSQL, PostGIS, Redis, SQLAlchemy, Alembic, Flyway, transactions and locking |
-| **Security** | Spring Security, JWT, refresh-token rotation, RBAC, ownership checks, CSRF, least privilege |
+| **Cloud and delivery** | AWS ECS Fargate, EC2, RDS, ECR, ALB, S3, CloudWatch, IAM, Secrets Manager, Terraform, Docker, GitHub Actions, Netlify, Cloudflare DNS |
+| **Security** | Spring Security, JWT, refresh-token rotation, OAuth with PKCE, RBAC, ownership checks, CSRF, least privilege |
 | **Testing** | Pytest, JUnit, MockMvc, Testcontainers, JaCoCo, Vitest, Testing Library, Playwright, axe-core, browser performance budgets |
-| **Cloud and delivery** | AWS ECS Fargate, RDS, ECR, ALB, ACM, Route 53, Secrets Manager, Terraform, Docker, Nginx, GitHub Actions, Netlify, Cloudflare DNS |
 | **Observability** | Structured logging, correlation IDs, health checks, Micrometer, OpenTelemetry, Prometheus, Grafana, Jaeger |
-| **Engineering practice** | Modular monoliths, state machines, Outbox, idempotency, ADRs, threat modelling and documented trade-offs |
+| **Frontend** | React, TypeScript, JavaScript, Vite, ES Modules, Canvas 2D, Three.js enhancements, responsive interfaces, API integration |
+| **Engineering practice** | Modular monoliths, state machines, durable workflows, Outbox, idempotency, ADRs, threat modelling and documented trade-offs |
 
 ## How I approach engineering
 
-I make transaction boundaries and access rules explicit, test failure paths alongside successful workflows, and document the reasoning behind architecture choices. Deployment evidence and known limitations are part of each case study.
+I make transaction boundaries and access rules explicit, test failure paths and document architectural trade-offs. For AI features, I validate model outputs, ground suggestions in approved evidence and keep consequential actions behind human review.
 
-My current learning interests include **performance engineering, distributed systems, applied AI and automation**. These are development directions, separate from the implemented portfolio evidence above.
+My focus is **backend reliability, cloud delivery and practical AI integration**. Each repository documents what is implemented, how it is tested and where further work is needed.
 
 ## Let's connect
 
-Interested in **Software Engineer, Backend Engineer and Full Stack Developer** roles, including opportunities involving cloud delivery and automation.
+Interested in **Backend Engineer, Software Engineer and Applied AI Engineer** roles. I also bring full-stack experience with React and TypeScript.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/ricardoportoie/) · [Browse my repositories](https://github.com/ricardoportoIE?tab=repositories)

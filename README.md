@@ -26,8 +26,8 @@
 
 ## Experience at a glance
 
-- **Freelance Software Engineer since 2020** — FastAPI/Django logistics APIs handling **over 1 million requests/month**; cut p95 latency by ~55%, duplicate updates by ~90% with AWS SQS/Lambda, and deployment time from 35 to 12 minutes with Docker, Terraform and GitHub Actions.
-- **Software Developer, Internal Systems — Brigada Militar, Brazil (2023–2026)** — PHP/React features for internal systems used by a statewide workforce of ~20,000, with role-based access control, regression testing and mentoring.
+- **Software Engineer — Independent Consultant (Contract / Project-based) since 2020** — Built REST APIs with FastAPI and Django handling **over 1 million requests/month**. Cut p95 latency by ~55%. Cut duplicate updates by ~90% with AWS SQS and Lambda. Cut deployment time from 35 to 12 minutes with Docker, Terraform and GitHub Actions.
+- **Software Developer, Internal Systems — Brigada Militar, Brazil (2023–2026)** — Developed features in PHP and React for internal systems used by a statewide workforce of ~20,000, with role-based access control and regression testing. Provided day-to-day support to junior colleagues.
 - **Postgraduate specialisation in Artificial Intelligence for Developers**, completed in 2026 · Higher Education Technology Degree in Internet Systems, IFSUL · **SBC Outstanding Student Award 2025**.
 
 ## Portfolio at a glance

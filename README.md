@@ -113,15 +113,16 @@ A full-stack recruitment workflow application with an end-to-end cloud deploymen
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Backend** | Python, FastAPI, Django REST Framework, Java, Spring Boot, REST APIs, OpenAPI, Pydantic |
-| **Applied AI** | OpenAI Responses API, RAG, hybrid search, pgvector, MCP tools, structured outputs, embeddings, evidence validation, human approval, AI evaluations and cost controls |
-| **Data** | SQL, PostgreSQL, PostGIS, Redis, SQLAlchemy, Alembic, Flyway, transactions and locking |
-| **Cloud and delivery** | AWS ECS Fargate, EC2, RDS, SQS, Lambda, ECR, ALB, S3, CloudWatch, IAM, Secrets Manager, Terraform, Docker, GitHub Actions, Netlify, Cloudflare DNS |
+| **Backend** | Python, FastAPI, Django, Django REST Framework, Java, Spring Boot, REST APIs, OpenAPI/Swagger, GraphQL, gRPC, SQLAlchemy, Alembic, Celery, Express, microservices, event-driven architecture, Pydantic, API design, JWT/RBAC |
+| **Frontend** | React, Next.js, TypeScript, Redux, Tailwind CSS, JavaScript, Vite, Canvas 2D, Three.js, responsive interfaces, API integration, component testing, accessibility |
+| **Data** | SQL, PostgreSQL, MySQL, PostGIS, pgvector, Redis, DynamoDB, Elasticsearch, dbt, Apache Spark, Flyway, transactions and locking |
+| **Messaging and async** | Kafka, RabbitMQ, AWS SQS, Lambda, idempotency, bounded retries, dead-letter queues |
+| **Cloud and delivery** | AWS ECS Fargate, EC2, RDS, SQS, Lambda, ECR, ALB, S3, CloudWatch, IAM, Secrets Manager, API Gateway, Step Functions, Terraform, AWS CDK, Docker, GitHub Actions, GitLab CI/CD, Netlify, Cloudflare DNS, Linux |
+| **Applied AI** | LLMs, RAG, AI agents, LangChain, prompt engineering, Hugging Face, fine-tuning, Amazon Bedrock, Amazon SageMaker, OpenAI Responses API, hybrid search, pgvector, MCP tools, structured outputs, embeddings, evidence validation, human approval, AI evaluations and cost controls |
 | **Security** | Spring Security, JWT, refresh-token rotation, OAuth/OIDC with PKCE, RBAC, ownership checks, CSRF, least privilege |
-| **Testing** | Pytest, JUnit, MockMvc, Testcontainers, JaCoCo, Vitest, Testing Library, Playwright, axe-core, browser performance budgets |
-| **Observability** | Structured logging, correlation IDs, health checks, Micrometer, OpenTelemetry, Prometheus, Grafana, Jaeger |
-| **Frontend** | React, TypeScript, JavaScript, Vite, Canvas 2D, Three.js, responsive interfaces, API integration |
-| **Engineering practice** | Modular monoliths, state machines, durable workflows, Outbox, idempotency, ADRs, threat modelling and documented trade-offs |
+| **Testing** | Pytest, JUnit, MockMvc, Testcontainers, JaCoCo, Vitest, Jest, Testing Library, Playwright (testing and automation), TDD, unit and integration testing, load testing (JMeter), Postman, mypy, Ruff, axe-core, browser performance budgets |
+| **Observability** | Structured logging, correlation IDs, health checks, Micrometer, OpenTelemetry, Prometheus, Grafana, CloudWatch, Jaeger |
+| **Engineering practice** | Agile/Scrum, code review, monorepos, modular monoliths, state machines, durable workflows, Outbox, idempotency, ADRs, threat modelling and documented trade-offs |
 
 ## How I approach engineering
 
